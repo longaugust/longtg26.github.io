@@ -9,7 +9,7 @@ window.PROFILE = {
   affiliationEn: "South China Normal University",
   affiliationZh: "华南师范大学",
   email: "",
-  portrait: "./portrait.jpg",
+  portrait: "./portrait.jpg?v=2",
   cvPdf: "",
   links: [],
   summaryEn: "My research interests include Chinese foreign policy analysis, comparative political theory, Global South studies, and empirical methods and their philosophical foundations.",
